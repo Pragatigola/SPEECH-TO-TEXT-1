@@ -40,7 +40,7 @@ The `transcriptions` table is created automatically on first start.
 - New Web Service from your GitHub repo:
   - Build command: `npm run build`
   - Start command: `npm start`
-  - Env vars: `DEEPGRAM_API_KEY`, `DATABASE_URL`, `DB_SSL=true`
+  
 
 ## API
 - `GET /api/transcriptions`
