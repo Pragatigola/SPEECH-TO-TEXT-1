@@ -3,10 +3,12 @@
 Node/Express + WebSocket backend, PostgreSQL, React (Vite) frontend.
 Speech-to-text: Deepgram Nova-3 (`language=multi`) streamed through the backend, so the API key stays on the server.
 
-## 1. Prerequisites
-- Node.js 18+
-- PostgreSQL
-- A Deepgram API key (https://deepgram.com)
+## 1. Tech Stack
+1.React.js + Vite
+2.Node.js + Express.js
+3.WebSockets
+4.PostgreSQL + pgAdmin 4
+5.Deepgram Nova-3
 
 ## 2. Setup
 ```bash
@@ -14,7 +16,7 @@ createdb speechdb        # or in psql: CREATE DATABASE speechdb;
 
 cd backend
 npm install
-cp .env.example .env     # then edit .env: add DEEPGRAM_API_KEY and your DATABASE_URL
+
 cd ../frontend
 npm install
 ```
@@ -22,10 +24,12 @@ npm install
 ## 3. Run (two terminals)
 ```bash
 # Terminal 1
-cd backend && npm start
+cd backend 
+npm start
 
 # Terminal 2
-cd frontend && npm run dev
+cd frontend 
+npm run dev
 ```
 Open http://localhost:5173 in Chrome and allow the microphone.
 
